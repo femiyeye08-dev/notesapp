@@ -1,0 +1,3 @@
+I have made quite a bit of progress
+I am exited to learn more 
+this will be my first push to git 
